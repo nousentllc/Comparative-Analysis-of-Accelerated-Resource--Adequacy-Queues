@@ -29,6 +29,20 @@ This research employs a mixed-methodological approach bridging financial econome
 2.  **Elasticity-Weighted Divergence Score ($\mathcal{D}_i$):** A novel metric developed to quantify the "structural distance" of any queue program from a normative baseline.
 3.  **Entropic Equity Metrics:** Introduces "Queue Survival Entropy" ($S_r$) to measure the fairness of queue access, distinguishing between "lottery-like" queues and deterministic gate-keeping.
 
+
+Citation
+
+@techreport{Candler2025,
+  author      = {Candler, Justin},
+  title       = {Comparative Analysis of Accelerated Resource-Adequacy Queues: Comprehensive Analysis \& Policy Roadmap},
+  year        = {2025},
+  month       = {July},
+  day         = {30},
+  note        = {Unpublished manuscript},
+  type        = {Report}
+}
+
+
 ## 📂 Repository Structure
 
 ```text
