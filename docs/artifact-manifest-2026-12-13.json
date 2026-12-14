@@ -1,0 +1,40 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/Comparative-Analysis-of-Accelerated-Resource--Adequacy-Queues",
+  "default_branch_commit_before_reconciliation": "179ae5905308d23ecab61ad18db8f7104c83e179",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "Comparative Analysis of Accelerated Resource--Adequacy Queues.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f32c37759de844b132476a621c66ef491c68335e",
+      "size": 188232,
+      "url": "https://api.github.com/repos/nousentllc/Comparative-Analysis-of-Accelerated-Resource--Adequacy-Queues/git/blobs/f32c37759de844b132476a621c66ef491c68335e",
+      "ref": "179ae5905308d23ecab61ad18db8f7104c83e179",
+      "branch": "main"
+    },
+    {
+      "path": "references.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c05516bfd1255ed911cef5cefaa43881f3b474b1",
+      "size": 2953,
+      "url": "https://api.github.com/repos/nousentllc/Comparative-Analysis-of-Accelerated-Resource--Adequacy-Queues/git/blobs/c05516bfd1255ed911cef5cefaa43881f3b474b1",
+      "ref": "179ae5905308d23ecab61ad18db8f7104c83e179",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "Comparative Analysis of Accelerated Resource--Adequacy Queues.tex",
+      "status": "not_rebuilt",
+      "reason": "! LaTeX Error: File `algorithm.sty' not found.",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
