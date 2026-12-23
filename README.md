@@ -1,5 +1,33 @@
 # Comparative Analysis of Accelerated Resource-Adequacy Queues (ARQs)
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision 51e660aa7](https://github.com/nousentllc/Comparative-Analysis-of-Accelerated-Resource--Adequacy-Queues/tree/51e660aa799c0b66a485b51cd3b63410c1316b73)
+
+### Manuscript and publication
+
+[Comparative analysis of accelerated resource-adequacy queues](Comparative%20Analysis%20of%20Accelerated%20Resource--Adequacy%20Queues.tex) is available as manuscript source. The [catalog](docs/ARTIFACT_CATALOG.md) records the gap in compiled coverage.
+
+### Findings and implications
+
+A faster queue changes the time capital is at risk. Compare the cost of financing that delay alongside the reliability screens each region applies.
+
+### Verification and Lean coverage
+
+The financing scenarios illustrate sensitivity to the assumed cost of capital. This repository contains no Lean proof files.
+
+### Negative results and counterexamples
+
+An earlier queue decision alone establishes neither earlier service nor a cheaper project.
+
+### Open questions
+
+Do financing gains persist when withdrawals and actual commercial-operation dates replace scheduled dates?
+
+### Versions and reproduction
+
+Hold project costs fixed, vary the delay and financing assumptions, then compare the WACC and cost distributions. [Recorded file identities](docs/artifact-manifest-2026-12-13.json)
+
 ## Manuscripts and preservation · December 13, 2026
 
 [Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
@@ -50,13 +78,6 @@ Citation
 }
 
 
-## 📂 Repository Structure
+## Source files
 
-```text
-.
-├── Comparative_Analysis_ARQ.pdf       # The full technical report
-├── tex/
-│   ├── main.tex                       # LaTeX source file
-│   ├── references.bib                 # Bibliography
-│   └── appendices/                    # Additional appendices (Risk, Climate, Security)
-└── README.md                          # This file
+The [bibliography](references.bib) and figures sit alongside the TeX. See the [financing sensitivity](delta_wacc_mc.png) and [net present value distribution](npv_mc_distribution.png).
